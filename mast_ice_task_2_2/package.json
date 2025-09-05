@@ -1,0 +1,9 @@
+{
+  "name": "bookly-app",
+  "version": "1.0.0",
+  "main": "homepage.html",
+  "author": "Shania Kuni",
+  "devDependencies": {
+    "electron": "^30.5.1"
+  }
+}
